@@ -48,7 +48,7 @@ Selecione um experimento para executar.
 
 Como exemplo, a imagem abaixo mostra a inicialização do experimento COMOKIT / Experiments / Lockdown / Realistic Lockdown Durations.gaml
 
-![](assets/img/comokit/lockdown.png)
+![](https://i.ibb.co/2NbftnP/lockdown.png)
 
 Clique no botão verde "Early containment" para iniciar esse experimento.
 

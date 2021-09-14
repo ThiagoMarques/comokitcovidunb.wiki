@@ -325,5 +325,7 @@ O novo modelo é colocado automaticamente na modelssubpasta. Se o conjunto de da
 
 ![](https://ibb.co/L8Ch8BG)
 
-*   [](mailto:gamacomokit@gmail.com)
-*   [](https://github.com/gamacomokitunb)
+Contato
+
+gamacomokit@gmail.com
+https://github.com/gamacomokitunb

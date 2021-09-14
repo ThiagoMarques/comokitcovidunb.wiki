@@ -1,6 +1,3 @@
-Descrição do modelo COMOKIT
-===========================
-
 Descrevemos nesta página o modelo COMOKIT (versão 1.0.1) usando o protocolo ODD padrão
 --------------------------------------------------------------------------------------
 

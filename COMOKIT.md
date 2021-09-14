@@ -1,4 +1,4 @@
-é um kit de modelagem escrito em GAMA para analisar e comparar intervenções contra a epidemia de COVID-19 na escala de uma cidade
+### é um kit de modelagem escrito em GAMA para analisar e comparar intervenções contra a epidemia de COVID-19 na escala de uma cidade
 ---------------------------------------------------------------------------------------------------------------------------------
 
 O COMOKIT é um modelo integrado complexo que combina vários submodelos especializados (transmissão, atividades, epidemiologia, etc.). Ele está totalmente descrito na forma de um documento ODD, , mas esta descrição não se refere aos aspectos operacionais de instalação, inicialização, parametrização e extensão do COMOKIT.

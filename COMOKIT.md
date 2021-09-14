@@ -13,7 +13,7 @@ O COMOKIT visa apoiar os decisores na resposta às questões mais urgentes usand
 *   Um submodelo de concepção e implementação de políticas e intervenções;
 *   Um modelo baseado em agenda de atividades pessoais em uma hora.
 
-O modelo básico representa a disseminação do COVID-19 e o impacto das políticas de controle na escala de uma comuna (~ 10.000 habitantes) usando:
+O modelo básico representa a disseminação do COVID-19 e o impacto das políticas de controle na escala de uma comunidade de aproximadamente 10.000 habitantes usando:
 
 **Uma abordagem baseada em agente:** Cada habitante é representado individualmente com suas características específicas (idade, sexo, domicílio), estado clínico e atividades diárias a partir de uma agenda gerada.
 
@@ -36,7 +36,7 @@ Descompacte-o no seu computador. Após esta etapa, extraia os arquivos na pasta 
 
 Inicie o aplicativo GAMA. Caso tenha dúvidas, veja a página com os passos de execução em [GAMA](gama.html).
 
-![](assets/img/comokit/init.png)
+![](https://ibb.co/QJt7W6L)
 
 Para realizar a instalação manual, visite a página oficial do COMOKIT e siga os procedimentos: [https://comokit.org/docs/gettingStarted](https://comokit.org/docs/gettingStarted).
 

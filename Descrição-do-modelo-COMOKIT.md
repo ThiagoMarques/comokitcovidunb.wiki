@@ -109,15 +109,15 @@ Gama.exe path\_to\_a\_model\_file#experiment\_name\_or\_number no Windows
 
 Depois da tela inicial, o GAMA solicitará que você escolha um espaço de trabalho no qual armazenar seus modelos e seus dados e configurações associados. A área de trabalho pode ser qualquer pasta em seu sistema de arquivos na qual você tenha privilégios de leitura / gravação. Se você deseja que o GAMA lembre-se de sua escolha na próxima vez que executá-lo (pode ser útil se você executar o Gama na linha de comando), simplesmente marque a opção correspondente. Se esta caixa de diálogo não aparecer ao iniciar o GAMA, provavelmente significa que você herdou de um espaço de trabalho mais antigo usado com uma versão anterior do GAMA (e ainda "lembrado"). Nesse caso, será emitido um aviso para indicar que a biblioteca de modelos está desatualizada, oferecendo-lhe a possibilidade de criar um novo espaço de trabalho.
 
-![](assets/img/install/install1.png)
+![](https://i.ibb.co/1mqQJnT/install1.png)
 
 Você pode inserir seu endereço ou navegar em seu sistema de arquivos usando o botão apropriado. Se a pasta já existe, ela será reutilizada (após um aviso se ainda não for um espaço de trabalho). Caso contrário, ele será criado. É sempre uma boa ideia, ao iniciar uma nova versão do GAMA pela primeira vez, criar um novo espaço de trabalho. Posteriormente, você poderá importar seus modelos existentes para ele. Não fazer isso pode levar a erros estranhos nos vários processos de validação.
 
-![](assets/img/install/install2.png)
+![](https://i.ibb.co/jgWXWMd/install2.png)
 
 Quando você tenta escolher um espaço de trabalho usado com um anterior do GAMA, o seguinte pop-up aparecerá.
 
-![](assets/img/install/install3.png)
+![](https://i.ibb.co/3hvsbLF/install3.png)
 
 ### Página de boas-vindas
 
@@ -125,11 +125,11 @@ Assim que o espaço de trabalho for criado, o GAMA será aberto e você verá su
 
 A perspectiva padrão na qual o GAMA é aberto é Modelagem . É composto por uma área central onde os editores GAML são exibidos, que é circundada por uma visualização do Navigator no lado esquerdo da janela, uma visualização Outline (vinculada ao editor aberto), a visualização Problems, que indica erros e avisos presente nos modelos armazenados na área de trabalho e em um console interativo, que permite ao modelador experimentar algumas expressões e obter um resultado imediato.
 
-![](assets/img/boas_vindas.png)
+![](https://i.ibb.co/pjPCH8F/boas-vindas.png)
 
 Na ausência de modelos abertos anteriormente, GAMA exibirá uma página de boas - vindas (na verdade, uma página da web), a partir da qual você pode encontrar links para o site, documentação atual, tutoriais, etc. Esta página pode ser mantida aberta (por exemplo, se você quiser para exibir a documentação ao editar modelos), mas também pode ser fechado com segurança (e reaberto mais tarde no menu "Visualizações").
 
-![](assets/img/boas_vindas2.png)
+![](https://i.ibb.co/jzpM2FN/boas-vindas-2.png)
 
 Veja mais informações sobre a instalação e execução do Gama em: [https://gama-platform.github.io/wiki/InstallationAndLaunching](https://gama-platform.github.io/wiki/InstallationAndLaunching)
 

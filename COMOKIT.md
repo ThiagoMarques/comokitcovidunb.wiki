@@ -54,11 +54,11 @@ Clique no botão verde "Early containment" para iniciar esse experimento.
 
 Selecione qual cidade deseja realizar o experimento:
 
-![](assets/img/comokit/choose_city.png)
+![](https://i.ibb.co/P5ZHn6Q/choose-city.png)
 
 O GAMA levará alguns segundos (dependendo da potência do seu computador) para criar as várias simulações e exibições. Você deve finalmente observar a imagem a seguir e as simulações rodam automaticamente.
 
-![](assets/img/comokit/run_lockdown.png)
+![](https://i.ibb.co/DfHnCNH/run-lockdown.png)
 
 ### Parametrizando simulações
 
@@ -599,19 +599,19 @@ A primeira etapa é duplicar (e renomear) esse projeto-modelo para que ele se to
 
 Localize-o primeiro (no Library modelsou no User modelsdependendo da instalação do COMOKIT):
 
-![](assets/img/comokit/apply_comokit_1.png)
+![](https://i.ibb.co/KbWnHz3/apply-comokit-1.png)
 
 Copie todo o projeto:
 
-![](assets/img/comokit/apply_comokit_2.png)
+![](https://i.ibb.co/g3HD4Tk/apply-comokit-2.png)
 
 Cole-o em User models:
 
-![](assets/img/comokit/apply_comokit_3.png)
+![](https://i.ibb.co/y4MdTZz/apply-comokit-3.png)
 
 Verifique se está colocado corretamente:
 
-![](assets/img/comokit/apply_comokit_4.png)
+![](https://i.ibb.co/yBBSKwT/apply-comokit-4.png)
 
 ### Crie um novo estudo de caso
 
@@ -639,15 +639,15 @@ No novo projeto criado após o modelo, escolha criar um novo arquivo de modelo. 
 
 Crie um novo arquivo de modelo (ainda não é um novo arquivo de experimento: os arquivos de modelo são mais flexíveis):
 
-![](assets/img/comokit/new_experience.png)
+![](https://ibb.co/4RXKnR5)
 
 Vários modelos (correspondentes aos presentes em ( Your Project/templates) são propostos além dos básicos:
 
-![](assets/img/comokit/new_experience2.png)
+![](https://ibb.co/KVkyJNN)
 
 O novo modelo é colocado automaticamente na modelssubpasta. Se o conjunto de dados for criado e localizado corretamente, o experimento que ele define pode ser executado imediatamente.
 
-![](assets/img/comokit/new_experience3.png)
+![](https://ibb.co/L8Ch8BG)
 
 *   [](mailto:gamacomokit@gmail.com)
 *   [](https://github.com/gamacomokitunb)

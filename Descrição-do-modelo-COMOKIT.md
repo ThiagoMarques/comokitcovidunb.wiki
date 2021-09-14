@@ -1,12 +1,3 @@
-    Gama COMOKIT         
-
-[GAMA COMOKIT](index.html) Menu
-
-*   [Início](index.html)
-*   [Sobre o projeto](about.html)
-*   [Documentação](document.html)
-*   [Contato](contact.html)
-
 Descrição do modelo COMOKIT
 ===========================
 

@@ -1,6 +1,3 @@
-COMOKIT
-=======
-
 é um kit de modelagem escrito em GAMA para analisar e comparar intervenções contra a epidemia de COVID-19 na escala de uma cidade
 ---------------------------------------------------------------------------------------------------------------------------------
 

@@ -64,11 +64,11 @@ Assim que o espaço de trabalho for criado, o GAMA será aberto e você verá su
 
 A perspectiva padrão na qual o GAMA é aberto é Modelagem . É composto por uma área central onde os editores GAML são exibidos, que é circundada por uma visualização do Navigator no lado esquerdo da janela, uma visualização Outline (vinculada ao editor aberto), a visualização Problems, que indica erros e avisos presente nos modelos armazenados na área de trabalho e em um console interativo, que permite ao modelador experimentar algumas expressões e obter um resultado imediato.
 
-![](assets/img/boas_vindas.png)
+![](assets/img/https://i.ibb.co/pjPCH8F/boas-vindas.png)
 
 Na ausência de modelos abertos anteriormente, GAMA exibirá uma página de boas - vindas (na verdade, uma página da web), a partir da qual você pode encontrar links para o site, documentação atual, tutoriais, etc. Esta página pode ser mantida aberta (por exemplo, se você quiser para exibir a documentação ao editar modelos), mas também pode ser fechado com segurança (e reaberto mais tarde no menu "Visualizações").
 
-![](assets/img/boas_vindas2.png)
+![](https://i.ibb.co/jzpM2FN/boas-vindas-2.png)
 
 Veja mais informações sobre a instalação e execução do Gama em: [https://gama-platform.github.io/wiki/InstallationAndLaunching](https://gama-platform.github.io/wiki/InstallationAndLaunching)
 
@@ -109,6 +109,3 @@ Todas as três maneiras são estritamente equivalentes em termos de cálculos (c
 *   O último é útil ao executar grandes conjuntos de simulações, especialmente em redes ou grades de computadores.
 
 Veja mais informações sobre Experimentos em execução em: [https://gama-platform.github.io/wiki/RunningExperiments](https://gama-platform.github.io/wiki/RunningExperiments)
-
-*   [](mailto:gamacomokit@gmail.com)
-*   [](https://github.com/gamacomokitunb)

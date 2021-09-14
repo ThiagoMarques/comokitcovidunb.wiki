@@ -1,7 +1,9 @@
 Documentação
 ============
 
-A documentação utilizada está disponível em:
+
+***
+
 
 **GAMA**
 

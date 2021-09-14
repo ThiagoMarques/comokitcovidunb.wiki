@@ -2,9 +2,6 @@ Documentação
 ============
 
 
-***
-
-
 **GAMA**
 
 [https://gama-platform.github.io/](https://gama-platform.github.io/)

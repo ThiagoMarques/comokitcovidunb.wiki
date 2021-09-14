@@ -170,6 +170,3 @@ Todas as três maneiras são estritamente equivalentes em termos de cálculos (c
 *   O último é útil ao executar grandes conjuntos de simulações, especialmente em redes ou grades de computadores.
 
 Veja mais informações sobre Experimentos em execução em: [https://gama-platform.github.io/wiki/RunningExperiments](https://gama-platform.github.io/wiki/RunningExperiments)
-
-*   [](mailto:gamacomokit@gmail.com)
-*   [](https://github.com/gamacomokitunb)

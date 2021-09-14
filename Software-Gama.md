@@ -1,15 +1,3 @@
-    Gama COMOKIT         
-
-[GAMA COMOKIT](index.html) Menu
-
-*   [Início](index.html)
-*   [Sobre o projeto](about.html)
-*   [Documentação](document.html)
-*   [Contato](contact.html)
-
-Software GAMA
-=============
-
 GAMA é um ambiente de desenvolvimento de modelagem e simulação para a construção de simulações baseadas em agentes espacialmente explícitas
 -------------------------------------------------------------------------------------------------------------------------------------------
 

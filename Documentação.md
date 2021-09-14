@@ -22,6 +22,3 @@ A documentação utilizada está disponível em:
 [https://github.com/COMOKIT/COMOKIT-Model](https://github.com/COMOKIT/COMOKIT-Model)
 
 [https://comokit.org/ressources/ODD-COMOKIT\_v1.0.1.pdf](https://comokit.org/ressources/ODD-COMOKIT_v1.0.1.pdf)
-
-*   [](mailto:gamacomokit@gmail.com)
-*   [](https://github.com/gamacomokitunb)

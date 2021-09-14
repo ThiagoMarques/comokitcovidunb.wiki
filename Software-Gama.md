@@ -52,11 +52,11 @@ Depois da tela inicial, o GAMA solicitará que você escolha um espaço de traba
 
 Você pode inserir seu endereço ou navegar em seu sistema de arquivos usando o botão apropriado. Se a pasta já existe, ela será reutilizada (após um aviso se ainda não for um espaço de trabalho). Caso contrário, ele será criado. É sempre uma boa ideia, ao iniciar uma nova versão do GAMA pela primeira vez, criar um novo espaço de trabalho. Posteriormente, você poderá importar seus modelos existentes para ele. Não fazer isso pode levar a erros estranhos nos vários processos de validação.
 
-![](assets/img/install/install2.png)
+![](https://i.ibb.co/jgWXWMd/install2.png)
 
 Quando você tenta escolher um espaço de trabalho usado com um anterior do GAMA, o seguinte pop-up aparecerá.
 
-![](assets/img/install/install3.png)
+![](https://i.ibb.co/3hvsbLF/install3.png)
 
 ### Página de boas-vindas
 

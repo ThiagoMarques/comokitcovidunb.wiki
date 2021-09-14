@@ -36,7 +36,7 @@ Descompacte-o no seu computador. Após esta etapa, extraia os arquivos na pasta 
 
 Inicie o aplicativo GAMA. Caso tenha dúvidas, veja a página com os passos de execução em [GAMA](gama.html).
 
-![](https://ibb.co/QJt7W6L)
+![Imagem instalação GAMA](https://ibb.co/QJt7W6L)
 
 Para realizar a instalação manual, visite a página oficial do COMOKIT e siga os procedimentos: [https://comokit.org/docs/gettingStarted](https://comokit.org/docs/gettingStarted).
 
